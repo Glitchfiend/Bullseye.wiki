@@ -1,6 +1,8 @@
 ![](http://i.imgur.com/hxTaZjo.png)
 
-Bomb Arrows are arrows that explode on contact with blocks and entities.  The will destroy most terrain blocks, although they have a smaller explosive radius and deal less damage than TNT.  Bomb Arrows are crafted with a [Bomb Arrow Topper](https://github.com/Glitchfiend/Bullseye/wiki/Bomb-Arrow-Topper), a stick, and a feather.
+Bomb Arrows are arrows that explode on contact with blocks and mobs.  The will destroy most terrain blocks, although they have a smaller explosive radius and deal less damage than TNT.  Bomb Arrows are crafted with a [Bomb Arrow Topper](https://github.com/Glitchfiend/Bullseye/wiki/Bomb-Arrow-Topper), a stick, and a feather.
+
+You can disable Bomb Arrows from destroying blocks in the configuration settings.  They will still damage mobs, however.
 
 ## Crafting Recipe
 
