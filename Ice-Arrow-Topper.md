@@ -2,4 +2,4 @@
 
 ## Crafting Recipe
 
-![](![](http://i.imgur.com/1IZVtrB.png))
+![](http://i.imgur.com/1IZVtrB.png)
