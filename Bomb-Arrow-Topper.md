@@ -5,3 +5,7 @@ Bomb Arrow Toppers are used to make [Bomb Arrows](https://github.com/Glitchfiend
 ## Crafting Recipe
 
 ![](http://i.imgur.com/bPKU0sQ.png)
+
+## Recipes Used In
+
+![](http://i.imgur.com/n21iyup.png)
