@@ -13,4 +13,4 @@ Dye Arrows can be made from any dye color, and allow the player to color various
 
 ## Crafting Recipe
 
-![](![](http://i.imgur.com/5Mb2luM.png))
+![](http://i.imgur.com/5Mb2luM.png)
