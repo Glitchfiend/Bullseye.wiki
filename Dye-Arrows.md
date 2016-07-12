@@ -11,6 +11,8 @@ Dye Arrows can be made from any dye color, and allow the player to dye various t
 - Wolf Collars
 - Players wearing Leather Armor
 
+Dye Arrows deal 1/8th of the amount of damage that regular arrows do.
+
 ## Crafting Recipe
 
 ![](http://i.imgur.com/5Mb2luM.png)
