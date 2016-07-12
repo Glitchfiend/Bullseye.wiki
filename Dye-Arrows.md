@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/77Z2pLh.png)
 
-Dye Arrows can be made from any dye color, and allow the player to color various things, including:
+Dye Arrows can be made from any dye color, and allow the player to dye various things, including:
 
 - Wool Blocks
 - Carpet Blocks
