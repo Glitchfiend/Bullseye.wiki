@@ -6,4 +6,4 @@
 
 ## Recipes Used In
 
-![](http://i.imgur.com/W4pZgRX.png)
+![](http://i.imgur.com/9rBynU9.png)
