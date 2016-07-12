@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/yG1Qw8d.png)
 
-Fire Arrow Toppers are used to make Fire Arrows.  They are crafted with 4 Blaze Powder and 1 coal.
+Fire Arrow Toppers are used to make [Fire Arrows](https://github.com/Glitchfiend/Bullseye/wiki/Fire-Arrow).  They are crafted with 4 Blaze powder and 1 coal.
 
 ## Crafting Recipe
 
