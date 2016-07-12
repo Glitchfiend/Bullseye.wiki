@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/jfyPEql.png)
 
+Ice Arrow Toppers are used to make [Ice Arrows](https://github.com/Glitchfiend/Bullseye/wiki/Ice-Arrow).  They are crafted with 4 snowballs and 1 ice block.
+
 ## Crafting Recipe
 
 ![](http://i.imgur.com/1IZVtrB.png)
