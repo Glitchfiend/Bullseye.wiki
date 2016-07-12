@@ -11,7 +11,7 @@
 
 ### Bomb Arrow
 
-![](http://i.imgur.com/n21iyup.png)
+![](http://i.imgur.com/2kthO0j.png)
 
 ### Diamond Arrow
 
@@ -50,7 +50,7 @@
 
 ### Bomb Arrow Topper
 
-![](http://i.imgur.com/bPKU0sQ.png)
+![](http://i.imgur.com/xvyN42U.png)
 
 ### Fire Arrow Topper
 
@@ -58,7 +58,7 @@
 
 ### Ice Arrow Topper
 
-![](http://i.imgur.com/1IZVtrB.png)
+![](http://i.imgur.com/kOL0ksn.png)
 
 ### Lightning Arrow Topper
 
