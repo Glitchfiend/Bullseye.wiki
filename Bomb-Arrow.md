@@ -11,4 +11,4 @@ You can disable Bomb Arrows from destroying blocks in the configuration settings
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/n21iyup.png)
+![](http://i.imgur.com/2kthO0j.png)
