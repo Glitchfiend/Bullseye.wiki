@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/hxTaZjo.png)
 
-Bomb Arrows are arrows that explode on contact with blocks and mobs.  The will destroy most terrain blocks, although they have a smaller explosive radius and deal less damage than TNT.  Bomb Arrows are crafted with gunpowder, a stick, and a feather.
+Bomb Arrows are arrows that explode on contact with blocks and mobs.  The will destroy most terrain blocks, although they have a smaller explosive radius and deal less damage than TNT.
 
 ![](http://i.imgur.com/XypkRBR.png)
 _Comparison between TNT explosions (left) and Bomb Arrow explosions (Right)_
