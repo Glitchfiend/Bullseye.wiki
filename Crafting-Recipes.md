@@ -1,17 +1,6 @@
-# Index
-
-**[Arrows](#arrows)**
-
-**[Toppers](#toppers)**
-
----
-
-# Arrows
-[Return to top](#top)
-
 ### Bomb Arrow
 
-![](http://i.imgur.com/2kthO0j.png)
+![](http://i.imgur.com/ZX2a6EC.png)
 
 ### Diamond Arrow
 
@@ -31,35 +20,16 @@
 
 ### Fire Arrow
 
-![](http://i.imgur.com/sCeZ3tM.png)
+![](http://i.imgur.com/rv5iHyu.png)
 
 ### Ice Arrow
 
-![](http://i.imgur.com/W4pZgRX.png)
+![](http://i.imgur.com/U05lorr.png)
 
 ### Lightning Arrow
 
-![](http://i.imgur.com/9rBynU9.png)
+![](http://i.imgur.com/04yyDdt.png)
 
 ### Training Arrow
 
 ![](http://i.imgur.com/0l9Prtt.png)
-
-# Toppers
-[Return to top](#top)
-
-### Bomb Arrow Topper
-
-![](http://i.imgur.com/xvyN42U.png)
-
-### Fire Arrow Topper
-
-![](http://i.imgur.com/FW9abd1.png)
-
-### Ice Arrow Topper
-
-![](http://i.imgur.com/kOL0ksn.png)
-
-### Lightning Arrow Topper
-
-![](http://i.imgur.com/0dK9p8G.png)
