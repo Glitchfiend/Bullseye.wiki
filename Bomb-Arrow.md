@@ -5,8 +5,6 @@ Bomb Arrows are arrows that explode on contact with blocks and mobs.  The will d
 ![](http://i.imgur.com/XypkRBR.png)
 _Comparison between TNT explosions (left) and Bomb Arrow explosions (Right)_
 
-Bomb Arrows deal 1/4th of the amount of damage that regular arrows do, in addition to exploding and hurting mobs.
-
 You can disable Bomb Arrows from destroying blocks in the configuration settings.  They will still damage mobs, however.
 
 ## Crafting Recipe
