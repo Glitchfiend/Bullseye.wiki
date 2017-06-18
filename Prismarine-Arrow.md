@@ -4,4 +4,4 @@ Prismarine Arrows are not affected by the slowdown arrows get underwater, offeri
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/lno2Foi.png)
+![](http://i.imgur.com/j2YZl2Z.png)
