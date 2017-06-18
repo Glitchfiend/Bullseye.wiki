@@ -12,7 +12,7 @@
 
 ### Egg Arrow
 
-![](http://i.imgur.com/L72V6vw.png)
+![](http://i.imgur.com/NQGtvSH.png)
 
 ### Extinguishing Arrow
 
@@ -29,6 +29,10 @@
 ### Lightning Arrow
 
 ![](http://i.imgur.com/04yyDdt.png)
+
+### Prismarine Arrow
+
+![](http://i.imgur.com/j2YZl2Z.png)
 
 ### Training Arrow
 
