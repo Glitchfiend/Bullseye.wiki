@@ -1,6 +1,6 @@
 ### Bomb Arrow
 
-![](http://i.imgur.com/ZX2a6EC.png)
+![](http://i.imgur.com/1YoFS1w.png)
 
 ### Diamond Arrow
 
@@ -24,7 +24,7 @@
 
 ### Ice Arrow
 
-![](http://i.imgur.com/U05lorr.png)
+![](http://i.imgur.com/b2PEorU.png)
 
 ### Lightning Arrow
 
