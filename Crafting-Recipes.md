@@ -16,7 +16,7 @@
 
 ### Extinguishing Arrow
 
-![](http://i.imgur.com/MVVSKZ6.png)
+![](http://i.imgur.com/jqcOMS0.png)
 
 ### Fire Arrow
 
