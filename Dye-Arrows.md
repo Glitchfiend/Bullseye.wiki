@@ -4,14 +4,16 @@ Dye Arrows can be made from any dye color, and allow the player to dye various t
 
 - Wool Blocks
 - Carpet Blocks
-- Hardened Clay Blocks
+- Terracotta Blocks
+- Glazed Terracotta Blocks
 - Concrete Blocks
 - Concrete Powder Blocks
 - Glass Blocks
 - Glass Pane Blocks
-- Sheep
+
+- Sheep Fleece
 - Wolf Collars
-- Players wearing Leather Armor
+- Worn Leather Armor
 
 Dye Arrows deal 1/8th of the amount of damage that regular arrows do, so they are good to use for minigames with other players.
 
