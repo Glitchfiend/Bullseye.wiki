@@ -5,6 +5,8 @@ Dye Arrows can be made from any dye color, and allow the player to dye various t
 - Wool Blocks
 - Carpet Blocks
 - Hardened Clay Blocks
+- Concrete Blocks
+- Concrete Powder Blocks
 - Glass Blocks
 - Glass Pane Blocks
 - Sheep
