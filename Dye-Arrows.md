@@ -10,7 +10,6 @@ Dye Arrows can be made from any dye color, and allow the player to dye various t
 - Concrete Powder Blocks
 - Glass Blocks
 - Glass Pane Blocks
-
 - Sheep Fleece
 - Wolf Collars
 - Worn Leather Armor
