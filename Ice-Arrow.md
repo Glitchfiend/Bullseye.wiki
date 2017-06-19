@@ -4,4 +4,4 @@ Ice Arrows can turn water into frosted ice, form snow on blocks, and turn ice bl
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/U05lorr.png)
+![](http://i.imgur.com/b2PEorU.png)
