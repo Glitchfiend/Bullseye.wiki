@@ -8,7 +8,7 @@
 ![](http://i.imgur.com/xTBJcd9.png) [Diamond Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Diamond-Arrow)  
 ![](http://i.imgur.com/bVQSxTd.png) [Dye Arrows](https://github.com/Glitchfiend/Bullseye/wiki/Dye-Arrows)  
 ![](http://i.imgur.com/mVKDpYM.png) [Egg Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Egg-Arrow)  
-![](http://i.imgur.com/ouA6gUD.png) [Ender Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Egg-Arrow)  
+![](http://i.imgur.com/ouA6gUD.png) [Ender Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Ender-Arrow)  
 ![](http://i.imgur.com/AD2Dpbm.png) [Extinguishing Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Extinguishing-Arrow)  
 ![](http://i.imgur.com/RWXDKz4.png) [Fire Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Fire-Arrow)  
 ![](http://i.imgur.com/W85EqAA.png) [Ice Arrow](https://github.com/Glitchfiend/Bullseye/wiki/Ice-Arrow)  
